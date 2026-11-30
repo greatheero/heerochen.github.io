@@ -1,4 +1,4 @@
-# logiTask Tasks
+# Tasks
 
 Reference list of the tasks shown on the logiTask home page (`assets/task_home.png`).
 

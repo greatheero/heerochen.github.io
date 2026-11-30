@@ -110,33 +110,8 @@
         <button onclick="switchView('home')" class="text-sm underline link-secondary">← Back to Home</button>
       </div>
 
-      <div class="space-y-14">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-          <div>
-            <h2 class="text-2xl font-bold mb-3">Typing Task</h2>
-            <div class="text-[14.5px] leading-relaxed c-ink space-y-3">
-              <p><span class="lead-label">What it is:</span> Typing Task is a standardized keyboard test in which participants type a passage to evaluate a keyboard’s typing performance.</p>
-              <p><span class="lead-label">What it measures:</span> The result is reported in words per minute (characters per minute for Chinese). It reflects both speed and errors, making performance easier to compare across keyboards and devices.</p>
-            </div>
-          </div>
-          <div class="flex items-center justify-center">
-            <img src="assets/tasks/typing.svg" alt="Typing task icon" class="h-64 w-64 object-contain">
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-          <div>
-            <h2 class="text-2xl font-bold mb-3">Counter Strafing Task</h2>
-            <div class="text-[14.5px] leading-relaxed c-ink space-y-3">
-              <p><span class="lead-label">What it is:</span> Counter-strafing is a key movement skill in Counter-Strike 2. Players briefly press the key opposite their current direction of travel to bring their character to a stop before shooting. Stopping sooner lets them fire an accurate shot sooner.</p>
-              <p><span class="lead-label">What it measures:</span> This metric measures how long a player takes to counter-strafe and become ready to fire an accurate shot. It tracks the timing between releasing A and pressing and releasing D, or releasing D and pressing and releasing A.</p>
-            </div>
-          </div>
-          <div class="flex items-center justify-center">
-            <img src="assets/tasks/counter-strafing.svg" alt="Counter strafing task icon" class="h-64 w-64 object-contain">
-          </div>
-        </div>
-      </div>
+      <!-- Project content is rendered from content/projects.md by js/projects.js -->
+      <div id="projects-root"></div>
     </section>
 
     <!-- CONTACT SUB-VIEW -->
@@ -235,5 +210,6 @@
   <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
   <script src="js/main.js"></script>
   <script src="js/resume.js"></script>
+  <script src="js/projects.js"></script>
 </body>
 </html>

@@ -236,3 +236,13 @@ body {
   .page-section { animation: none; }
   body, .circle-btn { transition: none; }
 }
+
+/* Projects (rendered from content/projects.md by js/projects.js) */
+.project-list { display: flex; flex-direction: column; gap: 3.5rem; }
+.project-row { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; }
+@media (min-width: 768px) { .project-row { grid-template-columns: 1fr 1fr; } }
+.project-title { font-size: 1.5rem; line-height: 2rem; font-weight: 700; margin-bottom: 0.75rem; }
+.project-body { font-size: 14.5px; line-height: 1.625; color: var(--text-primary); }
+.project-body > * + * { margin-top: 0.75rem; }
+.project-media { display: flex; align-items: center; justify-content: center; }
+.project-icon { height: 16rem; width: 16rem; object-fit: contain; }
