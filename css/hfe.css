@@ -122,6 +122,7 @@ body {
 
 /* Token-based colour utilities (replace hardcoded Tailwind colours) */
 .c-ink       { color: var(--text-primary); }
+.lead-label  { font-weight: 600; }
 .c-muted     { color: var(--text-muted); }
 .b-subtle    { border-color: var(--border-subtle); }
 .link-primary:hover   { color: var(--accent-primary); }

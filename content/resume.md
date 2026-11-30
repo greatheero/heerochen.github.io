@@ -1,9 +1,15 @@
 # Heero Yang-Peng Chen
-Human Factors Engineer | Hardware UX Designer | Senior Innovation Project Manager
+	Human Factors Engineer — Human Input Device and Product Innovation
 
 ## Profile
 
-Human factors engineer and UX designer with 18+ years of experience in hardware and software product development. At Logitech, I design and analyze studies of emerging gaming peripheral interactions, combining controlled experiments, sensor measurements, interviews, and statistical analysis. I work with product and engineering teams to turn user insights into product development priorities.
+Human factors and interaction design professional with 18+ years of experience bridging human factors, UX design, and engineering to develop user-centered technologies.
+
+My research focuses on understanding how physical human input devices, emerging technologies, and interaction design influence human behavior, performance, comfort, and experience.
+
+At Logitech, I lead Scenario Lab research initiatives, applying experimental design, sensor-based measurements, behavioral analysis, and statistical modeling to inform hardware innovation and product development decisions.
+
+With a background in biomechanical engineering, ergonomics, and UX design, I bring a multidisciplinary perspective to solving complex human–technology interaction challenges across hardware and software.
 
 ## Research Practice
 
@@ -23,10 +29,14 @@ Human factors engineer and UX designer with 18+ years of experience in hardware 
 Lead human factors research on gaming peripherals, from study design to analysis, and bring the findings to product and engineering teams to inform development decisions.
 
 - **Research program and scope.** Define research use cases, in-game tasks, protocols, performance metrics and data collection for new gaming peripherals interactions, across 30+ studies and products.
-- **Esports gaming keyboard perfomance study.** Designed and conducted a 24-participant within-subject study with professional and university esports players, using a modified Counter-Strike map and TMR sensors. Analyzed the results with ANOVA.
+
+- **NPI Force sensing keyboard new feature**
+- **Gaming keyboard with large touch screen**
+- **Controller Thumbstick new design**
+- **Magnetic Keyboard Innovation and Esports gaming keyboard perfomance study.** Designed and conducted a 24-participant within-subject study with professional and university esports players, using a modified Counter-Strike map and TMR sensors. Analyzed the results with ANOVA.
   - **Result:** 17% more counter-strafe headshots (8.82 vs. 7.56 average first-shot headshots; 1.06 s faster session completion) with Tunable SOCD and 430 ms (1%) improvement in movement timing with Omni-Direction (projected 150–190 ms CS2 round-start lead), compared with standard SOCD and conventional WASD movement. Tunable SOCD improved shooting stability and timing error tolerance when stopping, while Omni-Direction enabled smooth, joystick-like micro-angle adjustments.
   - **Outcome:** Tunable SOCD added to the product roadmap to ship in 2027 with the newest PRO gaming keyboard. 
-- **Headset ear-cup material study.** Organized a 30-participant controlled within-subject study in five-player team battles, using iButton temperature/humidity sensors and interviews. Analyzed the data in Python with ANOVA and a linear mixed-effects model.
+- **Headset comfort ear-cup material study.** Organized a 30-participant controlled within-subject study in five-player team battles, using iButton temperature/humidity sensors and interviews. Analyzed the data in Python with ANOVA and a linear mixed-effects model.
   - **Result:** 4.8% objective reduction in relative humidity (9 of 10 pro gamers showed lower ear-cup humidity after 1 hour of wear, with moisture stabilizing early at a lower plateau), compared with original leather earpads. While subjective humidity ratings remained close (-0.29 vs. -0.07 mean; 0.00 median), LMM analysis revealed perceived humidity is a stronger driver of prolonged comfort than temperature.
   - **Outcome:** established moisture-management performance as the primary CMF priority for improving long-session earpad comfort.
 - **Test methods.** Developed testing protocol for input latency, switch actuation, reaction time, shooting accuracy and gameplay errors, used in 4 projects, and now standard in Scenario Lab.
