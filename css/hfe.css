@@ -162,20 +162,42 @@ body {
   height: 136px;
   border-radius: 9999px;
   border: 1px solid var(--border-strong);
+  position: relative;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 0.5rem;
   font-weight: 600;
   font-size: 1.05rem;
   letter-spacing: 0.01em;
   cursor: pointer;
-  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
   user-select: none;
 }
-.btn-resume   { background-color: var(--accent-primary);   color: var(--text-on-primary); }
-.btn-projects { background-color: var(--accent-secondary); color: var(--text-on-secondary); }
-.btn-contact  { background-color: var(--status-info);      color: var(--text-on-primary); }
-.circle-btn:hover { background-color: var(--bg-canvas); color: var(--text-primary); }
+.btn-resume   { --btn-color: var(--accent-primary);   --btn-ink: var(--text-on-primary); }
+.btn-projects { --btn-color: var(--accent-secondary); --btn-ink: var(--text-on-secondary); }
+.btn-contact  { --btn-color: var(--status-info);      --btn-ink: var(--text-on-primary); }
+.circle-btn { background-color: var(--btn-color); color: var(--btn-ink); }
+.circle-btn::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1.5px dashed currentColor;
+  border-radius: 9999px;
+  opacity: 0.3;
+  pointer-events: none;
+}
+.btn-icon { height: 40px; width: auto; flex-shrink: 0; }
+.circle-btn:hover,
+.circle-btn:focus-visible {
+  /* Tinted wash of the button's own hue; icon, label and border take the full hue */
+  background-color: color-mix(in srgb, var(--btn-color) 16%, var(--bg-canvas));
+  color: var(--btn-color);
+  border-color: var(--btn-color);
+  transform: translateY(-2px);
+}
+.circle-btn:hover::after { opacity: 0.45; }
 
 /* Primary pill button (contact form submit) */
 .btn-pill {
@@ -216,11 +238,13 @@ body {
 
 @media (max-width: 1024px) {
   .portrait-wrapper { width: 340px; height: 340px; }
-  .circle-btn { width: 112px; height: 112px; font-size: 0.95rem; }
+  .circle-btn { width: 112px; height: 112px; font-size: 0.95rem; gap: 0.35rem; }
+  .btn-icon { height: 34px; }
 }
 @media (max-width: 640px) {
   .portrait-wrapper { width: 260px; height: 260px; }
-  .circle-btn { width: 96px; height: 96px; font-size: 0.9rem; }
+  .circle-btn { width: 96px; height: 96px; font-size: 0.85rem; gap: 0.25rem; }
+  .btn-icon { height: 28px; }
 }
 
 /* View Transitions */

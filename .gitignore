@@ -13,3 +13,5 @@ task_examples/
 # Secrets / future-proofing
 .env
 node_modules/
+# Scratch / design proposals
+temp/
